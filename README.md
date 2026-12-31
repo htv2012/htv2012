@@ -1,6 +1,9 @@
 ## Hi there 👋
 
-I am Hai Vu (he/him), a software development engineer in test (SDET) who lives in Washington State, USA.
+I am Hai Vu (he/him).
+
+- Love Linux, Python, Mac, and everything nice
+- Live in the USA
 
 
 ![Stat](https://github-readme-stats.vercel.app/api?username=htv2012)
